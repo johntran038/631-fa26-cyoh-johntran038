@@ -4,7 +4,7 @@
 The dataset used in this project comes from the U.S. Geological Survey (USGS). It focuses on the Susquehanna River in Pennsylvania and examines the presence of invasive Flathead Catfish and their relationship with the river's food web.
 
 #### Purpose
-This hypothesis will focus on the relationship between the presence of invasive Flathead Catfish and nitrogen isotope values in Channel Catfish.
+This hypothesis focuses on the relationship between the presence of invasive Flathead Catfish and nitrogen isotope values in Channel Catfish.
 
 ## Dataset
 * **Source:** [U.S. Geological Survey (USGS) Susquehanna River food web stable isotope dataset](https://www.sciencebase.gov/catalog/item/672b8474d34e16b32e738096) (`sia.dat`)
